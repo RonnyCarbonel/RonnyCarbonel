@@ -3,6 +3,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:0755A8,100:087ECA&height=190&section=header&text=RONNIE%20CARBONEL&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=INGENIER%C3%8DA%20DE%20SISTEMAS%20%7C%20TECNOLOG%C3%8DA%20%7C%20INNOVACI%C3%93N&descSize=13&descAlignY=65" width="100%"/>
 
+
+<img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="250">
+
+
 # RONNIE CARBONEL
 
 ### INGENIERÍA DE SISTEMAS
