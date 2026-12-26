@@ -6,6 +6,9 @@
 
 <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="250">
 
+![Banner Ronnie Carbonel](./banner_ronnie_carbonel_profesional.png)
+
+
 
 # RONNIE CARBONEL
 
