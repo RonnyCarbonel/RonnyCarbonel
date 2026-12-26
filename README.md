@@ -1,10 +1,8 @@
 ![Banner Ronnie Carbonel](./banner_ronnie_carbonel_profesional.png)
-
 <h1>
-  RONNIE CARBONEL
+  RONNIE CARBONEL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="80" align="center" alt="Osito trabajando" />
 </h1>
-
 
 
 
