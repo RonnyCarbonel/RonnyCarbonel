@@ -1,9 +1,17 @@
 ![Banner Ronnie Carbonel](./banner_ronnie_carbonel_profesional.png)
-<h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=000000&vCenter=true&width=320&lines=RONNIE+CARBONEL" alt="Ronnie Carbonel" align="center" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="80" align="center" alt="Osito trabajando" />
-</h1>
+
+<table>
+  <tr>
+    <td valign="middle">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=000000&vCenter=true&width=460&lines=RONNIE+CARBONEL" alt="Ronnie Carbonel" />
+    </td>
+    <td width="80"></td>
+    <td valign="middle">
+      <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="80" alt="Osito trabajando" />
+    </td>
+  </tr>
+</table>
+
 
 
 
