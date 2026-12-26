@@ -2,7 +2,8 @@
 
 <h1>
   <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="80" align="center" alt="Osito trabajando" />
-  RONNIE CARBONEL
+
+ 
 </h1>
 
 
