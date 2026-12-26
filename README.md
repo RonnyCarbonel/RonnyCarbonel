@@ -3,16 +3,16 @@
 <div align="center">
   <table>
     <tr>
-      <td align="left" valign="middle">
+      <td valign="middle">
         <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="120" alt="Osito trabajando" />
       </td>
-      <td align="left" valign="middle">
-        <h2 style="margin: 0;">RONNIE CARBONEL</h2>
-        
+      <td valign="middle">
+        <h2>RONNIE CARBONEL</h2>
       </td>
     </tr>
   </table>
 </div>
+
 
 
 
