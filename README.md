@@ -8,7 +8,7 @@
       </td>
       <td align="left" valign="middle">
         <h2 style="margin: 0;">RONNIE CARBONEL</h2>
-        <p style="margin: 0;">Ingeniería de Sistemas • Tecnología • Desarrollo • Datos • Innovación</p>
+        
       </td>
     </tr>
   </table>
