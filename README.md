@@ -1,6 +1,18 @@
 ![Banner Ronnie Carbonel](./banner_ronnie_carbonel_profesional.png)
 
-<img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="250">
+<div align="center">
+  <table>
+    <tr>
+      <td align="left" valign="middle">
+        <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="120" alt="Osito trabajando" />
+      </td>
+      <td align="left" valign="middle">
+        <h2 style="margin: 0;">RONNIE CARBONEL</h2>
+        <p style="margin: 0;">Ingeniería de Sistemas • Tecnología • Desarrollo • Datos • Innovación</p>
+      </td>
+    </tr>
+  </table>
+</div>
 
 
 
