@@ -1,39 +1,43 @@
 
-<!-- ===================================================== -->
-<!-- RONNIE CARBONEL | INGENIERÍA DE SISTEMAS               -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img src="banner_ronny_carbonel_github.png" width="100%" alt="Ronny Carbonel - Ingeniero de Sistemas"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D35,50:0755A8,100:087ECA&height=190&section=header&text=RONNIE%20CARBONEL&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=INGENIER%C3%8DA%20DE%20SISTEMAS%20%7C%20TECNOLOG%C3%8DA%20%7C%20INNOVACI%C3%93N&descSize=13&descAlignY=65" width="100%"/>
 
+# RONNIE CARBONEL
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00B4FF&center=true&vCenter=true&width=600&lines=Bienvenido+a+mi+perfil+de+GitHub;Aprendiendo+%7C+Creando+%7C+Innovando;Construyendo+mi+futuro+tecnol%C3%B3gico" />
+### INGENIERÍA DE SISTEMAS
+
+**Tecnología · Desarrollo · Datos · Innovación**
+
+<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=17&duration=3500&pause=1000&color=19C6D2&center=true&vCenter=true&width=600&lines=Transformando+ideas+en+soluciones;Explorando+nuevas+tecnolog%C3%ADas;Aprendizaje+continuo+e+innovaci%C3%B3n" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-RonnyCarbonel-0A192F?style=for-the-badge&logo=github&logoColor=00B4FF)](https://github.com/RonnyCarbonel)
+<a href="https://github.com/RonnyCarbonel">
+<img src="https://img.shields.io/badge/GitHub-RonnyCarbonel-101D35?style=for-the-badge&logo=github&logoColor=19C6D2"/>
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 SOBRE MÍ
+## 👨‍💻 PERFIL PROFESIONAL
 
-¡Hola! Soy **Ronny Carbonel** 👋
+Soy **Ronnie Carbonel**, orientado al campo de la **Ingeniería de Sistemas**, con interés en la tecnología, el desarrollo de software y la innovación digital.
 
-Soy apasionado por la **Ingeniería de Sistemas, la informática y la tecnología**.
+Me interesa comprender cómo funcionan los sistemas tecnológicos y cómo aplicar herramientas informáticas para optimizar procesos, gestionar información y desarrollar soluciones.
 
-Me interesa aprender, explorar y desarrollar soluciones tecnológicas que permitan resolver problemas mediante herramientas digitales.
+Me encuentro fortaleciendo continuamente mis conocimientos y habilidades en el entorno tecnológico.
 
-Actualmente estoy fortaleciendo mis conocimientos en programación y desarrollo de software.
+### Áreas de interés
 
-- 💻 Interesado en Ingeniería de Sistemas.
-- 🚀 Aprendiendo programación y nuevas tecnologías.
-- 🌐 Explorando el desarrollo web.
-- 🧠 En constante aprendizaje.
-- 🔧 Interesado en sistemas, software e innovación.
-- 🎯 Mi objetivo es desarrollar soluciones tecnológicas.
+- 💻 Desarrollo de software y aplicaciones.
+- 🗄️ Gestión y administración de bases de datos.
+- 🌐 Desarrollo web y tecnologías digitales.
+- 🔐 Seguridad informática.
+- ☁️ Infraestructura y servicios tecnológicos.
+- 📊 Análisis y gestión de información.
+- ⚙️ Automatización y optimización de procesos.
 
 ---
 
@@ -41,72 +45,79 @@ Actualmente estoy fortaleciendo mis conocimientos en programación y desarrollo 
 
 <div align="center">
 
-### Lenguajes de programación
+### Desarrollo y programación
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark"/>
 
-### Herramientas y plataformas
+### Bases de datos y sistemas
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,linux,windows&theme=dark"/>
+
+### Herramientas de desarrollo
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 </div>
 
 ---
 
-## 📚 MI RUTA DE APRENDIZAJE
+## 📚 FORMACIÓN Y APRENDIZAJE
 
-| Área | Objetivo |
+| Área | Enfoque |
 |:---|:---|
-| 🐍 Python | Fundamentos de programación |
-| 🌐 HTML | Desarrollo de páginas web |
-| 🎨 CSS | Diseño de interfaces |
-| ⚡ JavaScript | Programación web |
-| 🗄️ MySQL | Bases de datos |
-| 🔧 Git y GitHub | Control de versiones |
+| Programación | Lógica y desarrollo de software |
+| Desarrollo web | HTML, CSS y JavaScript |
+| Bases de datos | Modelamiento y consultas SQL |
+| Sistemas operativos | Administración y fundamentos |
+| Redes | Infraestructura y conectividad |
+| Ingeniería de software | Análisis y diseño de sistemas |
 
 ---
 
-## 📊 ESTADÍSTICAS DE GITHUB
+## 📈 ESTADÍSTICAS DE GITHUB
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RonnyCarbonel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050A18&title_color=00B4FF&icon_color=00B4FF&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RonnyCarbonel&show_icons=true&hide_border=true&bg_color=101D35&title_color=19C6D2&icon_color=087ECA&text_color=FFFFFF&include_all_commits=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyCarbonel&layout=compact&theme=tokyonight&hide_border=true&bg_color=050A18&title_color=00B4FF&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyCarbonel&layout=compact&hide_border=true&bg_color=101D35&title_color=19C6D2&text_color=FFFFFF"/>
 
-<br/>
+<br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=RonnyCarbonel&theme=tokyonight&hide_border=true&background=050A18&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=RonnyCarbonel&hide_border=true&background=101D35&ring=19C6D2&fire=087ECA&currStreakLabel=19C6D2&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
 </div>
 
 ---
 
-## 🎯 MIS OBJETIVOS
+## 🎯 OBJETIVOS PROFESIONALES
 
-- [ ] Dominar los fundamentos de programación.
-- [ ] Aprender desarrollo web.
-- [ ] Desarrollar proyectos tecnológicos.
-- [ ] Mejorar mis conocimientos en bases de datos.
-- [ ] Aprender nuevas herramientas informáticas.
-- [ ] Compartir mis proyectos en GitHub.
+- [ ] Fortalecer mis conocimientos en programación.
+- [ ] Desarrollar aplicaciones y soluciones digitales.
+- [ ] Profundizar en bases de datos.
+- [ ] Aprender sobre infraestructura y redes.
+- [ ] Explorar ciberseguridad y computación en la nube.
+- [ ] Construir un portafolio de proyectos tecnológicos.
+- [ ] Compartir conocimientos y proyectos en GitHub.
 
 ---
 
-## 🤝 CONECTEMOS
+## 🤝 CONTACTO Y COMUNIDAD
 
 <div align="center">
 
 <a href="https://github.com/RonnyCarbonel">
-<img src="https://img.shields.io/badge/GitHub-RonnyCarbonel-0A192F?style=for-the-badge&logo=github&logoColor=00B4FF"/>
+<img src="https://img.shields.io/badge/GitHub-Perfil_Profesional-101D35?style=for-the-badge&logo=github&logoColor=19C6D2"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A18,50:0755C9,100:00B4FF&height=100&section=footer"/>
+**RONNIE CARBONEL**
 
-### 💙 "El conocimiento se construye aprendiendo cada día."
+*Ingeniería de Sistemas | Tecnología | Innovación*
 
-**INGENIERÍA DE SISTEMAS | TECNOLOGÍA | INNOVACIÓN**
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101D35,50:0755A8,100:19C6D2&height=100&section=footer" width="100%"/>
 
 </div>
