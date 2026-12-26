@@ -1,15 +1,12 @@
 
 <!-- ===================================================== -->
-<!-- RONNY CARBONEL | INGENIERÍA DE SISTEMAS               -->
+<!-- RONNIE CARBONEL | INGENIERÍA DE SISTEMAS               -->
 <!-- ===================================================== -->
 
 <div align="center">
 
 <img src="banner_ronny_carbonel_github.png" width="100%" alt="Ronny Carbonel - Ingeniero de Sistemas"/>
 
-# 👨‍💻 RONNY CARBONEL
-
-### 💻 ING. DE SISTEMAS | TECNOLOGÍA | INFORMÁTICA | INNOVACIÓN
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00B4FF&center=true&vCenter=true&width=600&lines=Bienvenido+a+mi+perfil+de+GitHub;Aprendiendo+%7C+Creando+%7C+Innovando;Construyendo+mi+futuro+tecnol%C3%B3gico" />
 
@@ -66,7 +63,6 @@ Actualmente estoy fortaleciendo mis conocimientos en programación y desarrollo 
 | ⚡ JavaScript | Programación web |
 | 🗄️ MySQL | Bases de datos |
 | 🔧 Git y GitHub | Control de versiones |
-| 🐧 Linux | Sistemas operativos |
 
 ---
 
