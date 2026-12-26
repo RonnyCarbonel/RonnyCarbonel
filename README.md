@@ -74,22 +74,6 @@ Me encuentro fortaleciendo continuamente mis conocimientos y habilidades en el e
 
 ---
 
-## 📈 ESTADÍSTICAS DE GITHUB
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RonnyCarbonel&show_icons=true&hide_border=true&bg_color=101D35&title_color=19C6D2&icon_color=087ECA&text_color=FFFFFF&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyCarbonel&layout=compact&hide_border=true&bg_color=101D35&title_color=19C6D2&text_color=FFFFFF"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=RonnyCarbonel&hide_border=true&background=101D35&ring=19C6D2&fire=087ECA&currStreakLabel=19C6D2&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-
-</div>
-
----
-
 ## 🎯 OBJETIVOS PROFESIONALES
 
 - [ ] Fortalecer mis conocimientos en programación.
