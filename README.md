@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 <img src="./banner_ronnie_carbonel_profesional.png" width="100%" alt="Ronnie Carbonel Banner"/>
