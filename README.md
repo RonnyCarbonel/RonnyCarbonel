@@ -1,26 +1,38 @@
-&#x20;\<div align="center">
+```markdown
+<div align="center">
 
-\<img src="./banner_ronnie_carbonel_profesional.png" width="100%" alt="Banner Ronnie Carbonel"/>
+<img src="./banner_ronnie_carbonel_profesional.png" width="100%" alt="Ronnie Carbonel Banner"/>
 
-\<table> \<tr> \<td valign="middle"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=00D9FF&vCenter=true&width=460&lines=RONNIE+CARBONEL](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=800\&size=28\&pause=1000\&color=00D9FF\&vCenter=true\&width=460\&lines=RONNIE+CARBONEL)" alt="Ronnie Carbonel"/> \</td> \<td width="30">\</td> \<td valign="middle"> \<img src="[https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif](https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif)" width="90" alt="Osito trabajando"/> \</td> \</tr> \</table>
+<br/>
 
-### 💻 INGENIERÍA DE SISTEMAS
+<table align="center">
+<tr>
+<td valign="middle">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=27&pause=1000&color=00D9FF&vCenter=true&width=440&lines=RONNIE+CARBONEL" alt="Ronnie Carbonel"/>
+</td>
+<td valign="middle">
+<img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="85" alt="Osito trabajando"/>
+</td>
+</tr>
+</table>
 
-**Tecnología · Desarrollo de Software · Innovación**
+### INGENIERÍA DE SISTEMAS
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=600&size=16&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Transformando+ideas+en+soluciones;Explorando+nuevas+tecnolog%C3%ADas;Aprendizaje+continuo+e+innovaci%C3%B3n](https://readme-typing-svg.demolab.com?font=Roboto+Mono\&weight=600\&size=16\&duration=3500\&pause=1000\&color=A855F7\&center=true\&vCenter=true\&width=650\&lines=Transformando+ideas+en+soluciones;Explorando+nuevas+tecnolog%C3%ADas;Aprendizaje+continuo+e+innovaci%C3%B3n)" alt="Frases animadas"/>
+**Desarrollo de Software · Tecnología · Innovación**
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&size=15&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Transformando+ideas+en+soluciones;Explorando+nuevas+tecnologias;Aprendizaje+continuo+e+innovacion" alt="Frases animadas"/>
 
-\<a href="[https://github.com/RonnyCarbonel](https://github.com/RonnyCarbonel)">
-\<img src="[https://img.shields.io/badge/GitHub-RonnyCarbonel-1769FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-RonnyCarbonel-1769FF?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<br/>
 
-\<a href="[https://github.com/RonnyCarbonel?tab=repositories](https://github.com/RonnyCarbonel?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Repositorios-Explorar-00D9FF?style=for-the-badge&logo=github&logoColor=10152B](https://img.shields.io/badge/Repositorios-Explorar-00D9FF?style=for-the-badge\&logo=github\&logoColor=10152B)"/>
-\</a>
+<a href="https://github.com/RonnyCarbonel">
+<img src="https://img.shields.io/badge/GitHub-RonnyCarbonel-00D9FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-\</div>
+<a href="https://github.com/RonnyCarbonel?tab=repositories">
+<img src="https://img.shields.io/badge/REPOSITORIOS-EXPLORAR-A855F7?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"/>
+</a>
+
+</div>
 
 ---
 
@@ -30,122 +42,87 @@ Soy **Ronnie Carbonel**, orientado al campo de la **Ingeniería de Sistemas**, c
 
 Me interesa diseñar y construir soluciones tecnológicas que permitan resolver problemas, optimizar procesos y mejorar la gestión de información.
 
-Actualmente continúo fortaleciendo mis conocimientos mediante el aprendizaje y desarrollo de aplicaciones, explorando diferentes tecnologías, herramientas y metodologías del ecosistema de software.
-
-Creo en el aprendizaje continuo, la experimentación y la importancia de construir soluciones bien estructuradas, seguras y escalables.
+Actualmente continúo fortaleciendo mis conocimientos mediante el aprendizaje y desarrollo de aplicaciones, explorando nuevas tecnologías y herramientas del ecosistema de software.
 
 ---
 
 ## 🛠️ TECNOLOGÍAS Y HERRAMIENTAS
 
-Tecnologías y herramientas con las que trabajo y continúo fortaleciendo mis habilidades.
+### Lenguajes de programación
 
-### 💻 Lenguajes de programación
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,php,python,js,html,css,ts&theme=dark" alt="Lenguajes"/>
+</p>
 
-\<div align="center">
+### Frameworks y desarrollo
 
-\<img src="[https://skillicons.dev/icons?i=java,php,python,js,html,css,ts&theme=dark](https://skillicons.dev/icons?i=java,php,python,js,html,css,ts\&theme=dark)"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=spring,react,tailwind&theme=dark" alt="Frameworks"/>
+</p>
 
-\</div>
+### Bases de datos
 
-### ⚙️ Frameworks y desarrollo
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Bases de datos"/>
+</p>
 
-\<div align="center">
+### Herramientas
 
-\<img src="[https://skillicons.dev/icons?i=spring,react,tailwind&theme=dark](https://skillicons.dev/icons?i=spring,react,tailwind\&theme=dark)"/>
-
-\</div>
-
-### 🗄️ Bases de datos
-
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)"/>
-
-\</div>
-
-### 🔧 Herramientas y entornos de desarrollo
-
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,windows&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux,windows\&theme=dark)"/>
-
-\</div>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows&theme=dark" alt="Herramientas"/>
+</p>
 
 ---
 
 ## 🚀 ÁREAS DE INTERÉS
 
-| Área                         | Enfoque                                |
-| :--------------------------- | :------------------------------------- |
-| 💻 Desarrollo de software    | Aplicaciones y soluciones tecnológicas |
-| 🏗️ Arquitectura de software | Diseño y estructuración de sistemas    |
-| 🌐 Desarrollo web            | Aplicaciones web modernas              |
-| 🗄️ Bases de datos           | Modelamiento y gestión de información  |
-| 🤖 Inteligencia artificial   | Integración de IA en aplicaciones      |
-| 🔐 Ciberseguridad            | Seguridad de sistemas y aplicaciones   |
-| ☁️ Computación en la nube    | Infraestructura y servicios digitales  |
-| ⚙️ Automatización            | Optimización de procesos tecnológicos  |
+<p align="center">
+<img src="https://img.shields.io/badge/Desarrollo_de_Software-1769FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Arquitectura_de_Software-A855F7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Inteligencia_Artificial-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Bases_de_Datos-1769FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Ciberseguridad-A855F7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cloud_Computing-00D9FF?style=flat-square"/>
+</p>
 
 ---
 
-## 📚 FORMACIÓN Y APRENDIZAJE
+## 📚 APRENDIZAJE CONTINUO
 
-Me encuentro en constante aprendizaje y fortalecimiento de conocimientos en diferentes áreas de la Ingeniería de Sistemas.
-
-- Fundamentos de programación y lógica computacional.
-- Desarrollo de aplicaciones web.
+- Desarrollo de aplicaciones y sistemas.
 - Diseño y modelamiento de bases de datos.
-- Ingeniería y arquitectura de software.
-- Administración de sistemas y tecnologías.
-- Seguridad informática.
-- Nuevas tecnologías e inteligencia artificial.
+- Arquitectura y buenas prácticas de software.
+- Integración de nuevas tecnologías.
+- Inteligencia artificial aplicada al desarrollo.
+- Seguridad y escalabilidad de aplicaciones.
 
 ---
 
-## 📊 ESTADÍSTICAS DE GITHUB
+## 📊 GITHUB ANALYTICS
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=RonnyCarbonel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=A855F7&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=RonnyCarbonel\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=A855F7\&text_color=C9D1D9\&rank_icon=github)" alt="Estadísticas de GitHub"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RonnyCarbonel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=A855F7&text_color=C9D1D9" alt="Estadísticas GitHub"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyCarbonel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyCarbonel\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&text_color=C9D1D9)" alt="Lenguajes más utilizados"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyCarbonel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Lenguajes más utilizados"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://streak-stats.demolab.com?user=RonnyCarbonel&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=A855F7&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=RonnyCarbonel\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9FF\&fire=A855F7\&currStreakLabel=00D9FF)" alt="Racha de contribuciones"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=RonnyCarbonel&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=A855F7&currStreakLabel=00D9FF" alt="Actividad GitHub"/>
 
-\</div>
-
----
-
-## 🎯 FILOSOFÍA DE DESARROLLO
-
-- Aprendizaje continuo y mejora técnica.
-- Código limpio, organizado y mantenible.
-- Desarrollo de soluciones orientadas a problemas reales.
-- Investigación y exploración de nuevas tecnologías.
-- Innovación mediante herramientas digitales.
-- Seguridad y escalabilidad en el desarrollo de software.
+</div>
 
 ---
 
-## 🤝 CONECTA CONMIGO
+<div align="center">
 
-\<div align="center">
-
-\<a href="[https://github.com/RonnyCarbonel](https://github.com/RonnyCarbonel)">
-\<img src="[https://img.shields.io/badge/GitHub-RonnyCarbonel-1769FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-RonnyCarbonel-1769FF?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
+### CONNECT · CREATE · INNOVATE
 
 **RONNIE CARBONEL**
 
-*Ingeniería de Sistemas | Desarrollo de Software | Tecnología*
+*Ingeniería de Sistemas | Desarrollo de Software*
 
-\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10152B,50:1769FF,100:A855F7&height=110&section=footer" width="100%" alt="Footer"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:10152B,35:1769FF,70\:A855F7,100:00D9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:10152B,35:1769FF,70\:A855F7,100:00D9FF\&height=120\&section=footer)" width="100%" alt="Footer"/>
-
-\</div>
+</div>
+```
