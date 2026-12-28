@@ -1,6 +1,3 @@
-![Banner Ronnie Carbonel](./banner_ronnie_carbonel_profesional.png)
-
-
 <div align="center">
 
 <img src="./banner_ronnie_carbonel_profesional.png" width="100%" alt="Banner Ronnie Carbonel"/>
