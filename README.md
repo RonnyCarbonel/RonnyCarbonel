@@ -1,33 +1,36 @@
 ![Banner Ronnie Carbonel](./banner_ronnie_carbonel_profesional.png)
 
+
+<div align="center">
+
+<img src="./banner_ronnie_carbonel_profesional.png" width="100%" alt="Banner Ronnie Carbonel"/>
+
 <table>
-  <tr>
-    <td valign="middle">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=000000&vCenter=true&width=460&lines=RONNIE+CARBONEL" alt="Ronnie Carbonel" />
-    </td>
-    <td width="80"></td>
-    <td valign="middle">
-      <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="80" alt="Osito trabajando" />
-    </td>
-  </tr>
+<tr>
+<td valign="middle">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=00D9FF&vCenter=true&width=460&lines=RONNIE+CARBONEL" alt="Ronnie Carbonel"/>
+</td>
+<td width="30"></td>
+<td valign="middle">
+<img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="90" alt="Osito trabajando"/>
+</td>
+</tr>
 </table>
 
+### 💻 INGENIERÍA DE SISTEMAS
 
+**<span style="color:#00D9FF">Tecnología</span> · Desarrollo · Datos · Innovación**
 
-
-
-
-
-### INGENIERÍA DE SISTEMAS
-
-**Tecnología · Desarrollo · Datos · Innovación**
-
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=17&duration=3500&pause=1000&color=19C6D2&center=true&vCenter=true&width=600&lines=Transformando+ideas+en+soluciones;Explorando+nuevas+tecnolog%C3%ADas;Aprendizaje+continuo+e+innovaci%C3%B3n" />
+<img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=600&size=17&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Transformando+ideas+en+soluciones;Explorando+nuevas+tecnolog%C3%ADas;Aprendizaje+continuo+e+innovaci%C3%B3n" />
 
 <br/>
 
 <a href="https://github.com/RonnyCarbonel">
-<img src="https://img.shields.io/badge/GitHub-RonnyCarbonel-101D35?style=for-the-badge&logo=github&logoColor=19C6D2"/>
+<img src="https://img.shields.io/badge/GitHub-RonnyCarbonel-1769FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/RonnyCarbonel?tab=repositories">
+<img src="https://img.shields.io/badge/Proyectos-00D9FF?style=for-the-badge&logo=github&logoColor=10152B"/>
 </a>
 
 </div>
@@ -42,7 +45,7 @@ Me interesa comprender cómo funcionan los sistemas tecnológicos y cómo aplica
 
 Me encuentro fortaleciendo continuamente mis conocimientos y habilidades en el entorno tecnológico.
 
-### Áreas de interés
+### 🚀 ÁREAS DE INTERÉS
 
 - 💻 Desarrollo de software y aplicaciones.
 - 🗄️ Gestión y administración de bases de datos.
@@ -58,15 +61,15 @@ Me encuentro fortaleciendo continuamente mis conocimientos y habilidades en el e
 
 <div align="center">
 
-### Desarrollo y programación
+### 💻 Desarrollo y programación
 
 <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark"/>
 
-### Bases de datos y sistemas
+### 🗄️ Bases de datos y sistemas
 
 <img src="https://skillicons.dev/icons?i=mysql,linux,windows&theme=dark"/>
 
-### Herramientas de desarrollo
+### ⚙️ Herramientas de desarrollo
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
@@ -78,12 +81,12 @@ Me encuentro fortaleciendo continuamente mis conocimientos y habilidades en el e
 
 | Área | Enfoque |
 |:---|:---|
-| Programación | Lógica y desarrollo de software |
-| Desarrollo web | HTML, CSS y JavaScript |
-| Bases de datos | Modelamiento y consultas SQL |
-| Sistemas operativos | Administración y fundamentos |
-| Redes | Infraestructura y conectividad |
-| Ingeniería de software | Análisis y diseño de sistemas |
+| 💻 Programación | Lógica y desarrollo de software |
+| 🌐 Desarrollo web | HTML, CSS y JavaScript |
+| 🗄️ Bases de datos | Modelamiento y consultas SQL |
+| 🖥️ Sistemas operativos | Administración y fundamentos |
+| 🌐 Redes | Infraestructura y conectividad |
+| ⚙️ Ingeniería de software | Análisis y diseño de sistemas |
 
 ---
 
@@ -104,7 +107,7 @@ Me encuentro fortaleciendo continuamente mis conocimientos y habilidades en el e
 <div align="center">
 
 <a href="https://github.com/RonnyCarbonel">
-<img src="https://img.shields.io/badge/GitHub-Perfil_Profesional-101D35?style=for-the-badge&logo=github&logoColor=19C6D2"/>
+<img src="https://img.shields.io/badge/GitHub-Perfil_Profesional-1769FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -115,6 +118,10 @@ Me encuentro fortaleciendo continuamente mis conocimientos y habilidades en el e
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101D35,50:0755A8,100:19C6D2&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10152B,35:1769FF,70:A855F7,100:00D9FF&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
+
+
+
+
