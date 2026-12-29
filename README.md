@@ -4,17 +4,12 @@
 
 <br/>
 
-<table align="center">
-<tr>
-<td valign="middle">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=00D9FF&vCenter=true&width=460&lines=RONNIE+CARBONEL" alt="Ronny Carbonel"/>
-</td>
-<td width="25"></td>
-<td valign="middle">
-<img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="90" alt="Osito trabajando"/>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=00D9FF&vCenter=true&width=460&lines=RONNIE+CARBONEL" alt="Ronny Carbonel"/>
+  <img src="https://media.tenor.com/GN73MKBawZYAAAAj/busy-cute.gif" width="90" alt="Osito trabajando"/>
+</p>
+
+</div>
 
 ### 💻 INGENIERÍA DE SISTEMAS
 
