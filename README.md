@@ -100,15 +100,10 @@ Actualmente continúo fortaleciendo mis conocimientos mediante el aprendizaje y 
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=RonnyCarbonel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=A855F7&text_color=C9D1D9" alt="Estadísticas GitHub"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RonnyCarbonel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" alt="Lenguajes más utilizados"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=RonnyCarbonel&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=A855F7&currStreakLabel=00D9FF" alt="Racha de contribuciones"/>
 
 </div>
 
----
+
 
 ## 🎯 FILOSOFÍA DE DESARROLLO
 
