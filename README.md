@@ -92,18 +92,6 @@ Actualmente continúo fortaleciendo mis conocimientos mediante el aprendizaje y 
 - Inteligencia artificial aplicada al desarrollo.
 - Seguridad y escalabilidad de aplicaciones.
 
----
-
-## 📊 ESTADÍSTICAS DE GITHUB
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RonnyCarbonel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=A855F7&text_color=C9D1D9" alt="Estadísticas GitHub"/>
-
-
-</div>
-
-
 
 ## 🎯 FILOSOFÍA DE DESARROLLO
 
